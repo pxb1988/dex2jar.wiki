@@ -1,14 +1,14 @@
 # FAQ
 
   1. Is dex2jar a dex decompiler
-  + How to decompile a dex file
-  * Got OutOfMemoryError: Java heap space
-  * Want to modify a apk/dex file
-  * Want to read dex file using dex2jar
-  * Build dex2jar from source
-  * java.lang.UnsupportedClassVersionError: Bad version n
-  * How can I get the nightly build of dex2jar
-  * How to convert jar bak to dex
+  1. How to decompile a dex file
+  1. Got OutOfMemoryError: Java heap space
+  1. Want to modify a apk/dex file
+  1. Want to read dex file using dex2jar
+  1. Build dex2jar from source
+  1. java.lang.UnsupportedClassVersionError: Bad version n
+  1. How can I get the nightly build of dex2jar
+  1. How to convert jar bak to dex
 
 ### Is dex2jar a dex decompiler
 
@@ -61,7 +61,7 @@ See the [How to buid dex2jar from source](BuildFromSource)
 Please check the version of jdk:
 
    1. dex2jar-0.0.9.x require jdk6+
-   * dex2jar-2.x require jdk7+
+   1. dex2jar-2.x require jdk7+
 
 ### How can I get the nightly build of dex2jar
 

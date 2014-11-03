@@ -27,4 +27,4 @@ if build successfull, the zip file is under dex-tools/target/.
 
 # Other code mirrors
   1. Bitbucket <https://bitbucket.org/pxb1988/dex2jar>
-  + Google Code <https://code.google.com/p/dex2jar/> *outdated, my account is banned*
+  2. Google Code <https://code.google.com/p/dex2jar/> *outdated, my account is banned*
