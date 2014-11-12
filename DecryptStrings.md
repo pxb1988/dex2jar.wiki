@@ -1,6 +1,6 @@
 # Introduction
 
-dex-tool-0.0.9.12 add support to Decrypt Strings in a jar 
+dex-tools-0.0.9.12 add support to Decrypt Strings in a jar 
 
 # Details
 
@@ -21,7 +21,9 @@ now if we can figure out which method is the decrypt-method we can call
 
 d2j-decrpyt-string.sh will invoke the decrypt-method by reflection and replace the encrypted string with the original string. 
 
-NOTICE: the decrypt-method must be static and takes only one string argument and return string ( signature like `public static String xxx(String a)` ). 
+### WARN
+The decrypt method is invoked on your machine. malicious code maybe trigged.
+Carefully selecting the decrypt method.
 
 ## before
 
@@ -30,3 +32,16 @@ NOTICE: the decrypt-method must be static and takes only one string argument and
 ## after
 
 ![](http://wiki.dex2jar.googlecode.com/hg/images/decrypt-string-after.png)
+
+# Update
+
+dex-tools-2.1 add support to invoke method with primitive arguments, like [DashO Pro style](http://ananasec.blogspot.it/2014/10/an-extension-of-dex2jars-string.html) and
+Dexguard style `static String x(int, int, int)` string encryption
+
+    # the Obad sample
+    d2j-decrypt-string.sh  E1064BFD836E4C895B569B2DE4700284-dex2jar.jar \
+        --decrypt-method-name oCIlCll \
+        --decrypt-method-owner com.android.system.admin.CCOIoll \
+        --arg-types int,int,int \
+        -cp /opt/android-sdk-linux/platforms/android-19/android.jar
+    # '--parameters-descriptor III' is equals to '--arg-types int,int,int'
