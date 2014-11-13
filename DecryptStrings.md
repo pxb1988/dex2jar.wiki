@@ -27,11 +27,11 @@ Carefully selecting the decrypt method.
 
 ## before
 
-![](http://wiki.dex2jar.googlecode.com/hg/images/decrypt-string-before.png)
+![decrypt-string-before.png](https://bitbucket.org/repo/9AdL9E/images/3024502489-decrypt-string-before.png)
 
 ## after
 
-![](http://wiki.dex2jar.googlecode.com/hg/images/decrypt-string-after.png)
+![decrypt-string-after.png](https://bitbucket.org/repo/9AdL9E/images/239299026-decrypt-string-after.png)
 
 # Update
 
