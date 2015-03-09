@@ -45,3 +45,14 @@ Dexguard style `static String x(int, int, int)` string encryption
         --arg-types int,int,int \
         -cp /opt/android-sdk-linux/platforms/android-19/android.jar
     # '--parameters-descriptor III' is equals to '--arg-types int,int,int'
+
+
+as reversion acfbe14 we add support to use dex2jar IR to static analyze more const arguments, and is able to decrypt jeb-style `static String x(byte[], int, int)` string encryption
+
+    # the jeb jar
+    d2j-dexrypt-string.sh jeb.jar \
+        --parameters-descriptor [BII \
+        --deep-analyze \
+        --decrypt-method-name ... \
+        --decrypt-method-owner ...
+
