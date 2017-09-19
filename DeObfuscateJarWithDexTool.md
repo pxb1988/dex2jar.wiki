@@ -1,4 +1,8 @@
-#NOTICE outdated
+# IMPORTANT
+
+these tools were removed and are no longer supported in dex2jar version 2.0 and later.
+
+if you know of alternative tools for renaming identifiers in Java bytecode using a map file, please add them here.
 
 # Introduction
 
