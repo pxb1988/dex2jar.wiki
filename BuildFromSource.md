@@ -18,12 +18,6 @@
 
 1. build the project 
 
-    * by Maven
-
-            cd dex2jar-2.x
-            mvn clean package
-            # if build successfull, the zip file is under dex-tools/target/
-
     * by Gradle
 
             cd dex2jar-2.x
