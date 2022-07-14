@@ -1,4 +1,4 @@
-**Latest Release**
+[**Latest Release**](https://tracker.iplocation.net/ioif/)
 
 **Project move to [SourceForge](https://sourceforge.net/p/dex2jar) and [Bitbucket](https://bitbucket.org/pxb1988/dex2jar) and [Github](https://github.com/pxb1988/dex2jar)**
 
