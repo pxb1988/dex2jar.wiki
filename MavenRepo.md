@@ -1,8 +1,17 @@
-# Introduction
+# Important: as of 2023, this maven repo no longer exists.
+
+
+
+
+
+
+## Introduction
 
 dex2jar host a maven repository at cloudbees 
 
-# Details
+
+
+## Details
 
 add dex2jar reop to your pom.xml (release builds) 
     
